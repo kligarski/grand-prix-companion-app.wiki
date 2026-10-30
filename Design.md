@@ -48,4 +48,4 @@ Ekran modalny wyświetlany po kliknięciu przycisku w nagłówku. Pozwala na cof
 
 | iOS | Android |
 | --- | --- |
-| <img width="487" height="1055" alt="obraz" src="https://github.com/user-attachments/assets/5b8c44ae-3180-40c2-ab0f-b144ff9ca858" /> | <img width="515" height="1115" alt="obraz" src="https://github.com/user-attachments/assets/43af51a0-6813-4e28-bdab-39d3c623d85c" /> |
+| <img width="auto" height="1000" alt="obraz" src="https://github.com/user-attachments/assets/5b8c44ae-3180-40c2-ab0f-b144ff9ca858" /> | <img width="auto" height="1000" alt="obraz" src="https://github.com/user-attachments/assets/43af51a0-6813-4e28-bdab-39d3c623d85c" /> |
