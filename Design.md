@@ -1,3 +1,21 @@
 ## Wireframes
 
 <img alt="grand_prix_companion_app_wireframes" src="https://github.com/user-attachments/assets/2d4d6b07-8c7b-46c8-9472-d76e46bbb906" />
+
+## Design
+
+### Onboarding
+
+Przy pierwszym uruchomieniu aplikacji, użytkownik jest pytany o wyróżnionego kierowcę.
+
+| iOS | Android |
+|---|---|
+| <img width="auto" height="800" alt="obraz" src="https://github.com/user-attachments/assets/16db584c-2211-4630-9553-25defbe75299" /> | <img width="auto" height="800" alt="obraz" src="https://github.com/user-attachments/assets/9d54a62f-4e9b-4a20-b019-eb3b8a8c8da9" /> |
+
+### Główny ekran
+
+Widok pokazuje informacje o aktualnym sezonie: harmonogram najbliższych zawodów, statystyki kierowców i zespołów, z zaznaczonym wybranym kierowcą. Opcja "Spoiler" pozwala schować wyniki, jeśli użytkownik jeszcze nie widział transmisji.
+
+| iOS | iOS (jasny) | Android | Android (jasny) |
+| --- | --- | --- | --- |
+| <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/7f7c8099-d25e-44d7-8f36-10c0c371d15a" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/2c60b754-25e9-4047-b1e8-3c24c966c121" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/35556784-8899-421a-9358-3449aee2da55" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/f83c93ab-cb0a-4c44-a156-88423401dca4" /> |
