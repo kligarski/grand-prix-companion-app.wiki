@@ -40,4 +40,4 @@ Ekran modalny wyświetlany po kliknięciu widgetu Race control. Listuje wszystki
 
 | iOS | Android |
 |---|---|
-| <img width="487" height="1055" alt="obraz" src="https://github.com/user-attachments/assets/c1108adc-d30f-47de-81a5-9dd02eb00dfe" /> | <img width="515" height="1115" alt="obraz" src="https://github.com/user-attachments/assets/3490813a-2067-4197-8a90-92f0cd8970d1" /> |
+| <img width="auto" height="1000" alt="obraz" src="https://github.com/user-attachments/assets/c1108adc-d30f-47de-81a5-9dd02eb00dfe" /> | <img width="auto" height="1000" alt="obraz" src="https://github.com/user-attachments/assets/3490813a-2067-4197-8a90-92f0cd8970d1" /> |
