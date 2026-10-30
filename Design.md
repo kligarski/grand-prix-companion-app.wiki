@@ -33,3 +33,11 @@ Do stopki przypięty jest widok z wyróżnionym kierowcą, ciągle widoczny.
 | iOS | iOS (jasny) | Android | Android (jasny) |
 | --- | --- | --- | --- |
 | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/cac53382-3ac4-493b-a60f-3af8cb39cd96" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/dd438613-0000-4db6-abdb-ddb051dd05be" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/b3b03fcb-94f2-4592-9924-08ca399481a7" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/4fcdd2eb-7ebd-4889-b315-3cbc2bacd35e" /> |
+
+### Race Control
+
+Ekran modalny wyświetlany po kliknięciu widgetu Race control. Listuje wszystkie komunikaty które pojawiły się w wyścigu.
+
+| iOS | Android |
+|---|---|
+| <img width="487" height="1055" alt="obraz" src="https://github.com/user-attachments/assets/c1108adc-d30f-47de-81a5-9dd02eb00dfe" /> | <img width="515" height="1115" alt="obraz" src="https://github.com/user-attachments/assets/3490813a-2067-4197-8a90-92f0cd8970d1" /> |
