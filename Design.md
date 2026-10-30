@@ -49,3 +49,11 @@ Ekran modalny wyświetlany po kliknięciu przycisku w nagłówku. Pozwala na cof
 | iOS | Android |
 | --- | --- |
 | <img width="auto" height="1000" alt="obraz" src="https://github.com/user-attachments/assets/5b8c44ae-3180-40c2-ab0f-b144ff9ca858" /> | <img width="auto" height="1000" alt="obraz" src="https://github.com/user-attachments/assets/43af51a0-6813-4e28-bdab-39d3c623d85c" /> |
+
+### Sektory
+
+Ekran modalny wyświetlany po kliknięciu w sektor na mapie. Pokazuje informacje o sektorze: aktualne najlepsze czasy, którzy kierowcy się w nim znajdują, flagi.
+
+| iOS | Android |
+| --- | --- |
+| <img width="auto" height="1000" alt="obraz" src="https://github.com/user-attachments/assets/e4618f3c-594a-4d0b-9ccd-4f7da67715af" /> | <img width="auto" height="1000" alt="obraz" src="https://github.com/user-attachments/assets/ac2f6ce6-cb6f-4469-80a7-8b9bd1ccfa47" /> |
