@@ -57,3 +57,11 @@ Ekran modalny wyświetlany po kliknięciu w sektor na mapie. Pokazuje informacje
 | iOS | Android |
 | --- | --- |
 | <img width="auto" height="1000" alt="obraz" src="https://github.com/user-attachments/assets/e4618f3c-594a-4d0b-9ccd-4f7da67715af" /> | <img width="auto" height="1000" alt="obraz" src="https://github.com/user-attachments/assets/ac2f6ce6-cb6f-4469-80a7-8b9bd1ccfa47" /> |
+
+### Asystent AI
+
+Panel asystenta, wyświetlany po kliknięciu przycisku w nagłówku. Asystent jest modelem on-device, który jest w stanie odpowiadać na pytania dotyczące aktualnego wyścigu, np: "Kiedy kierowca X ostatni raz zjechał do pit stopu?".
+
+| iOS | Android |
+| --- | --- |
+| <img width="487" height="1055" alt="obraz" src="https://github.com/user-attachments/assets/0a5277a0-153a-44d5-ad8c-d6b6b29afd37" /> | <img width="515" height="1115" alt="obraz" src="https://github.com/user-attachments/assets/d2a85009-2620-426e-9df9-010d46253f4e" /> |
