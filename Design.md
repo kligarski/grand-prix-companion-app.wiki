@@ -73,3 +73,15 @@ Ekran ustawień jest wyświetlany po kliknięciu przycisku z zębatką na Ekrani
 | iOS | Android |
 | --- | --- |
 | <img width="400" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/146153b5-9970-43f8-aa3a-adadf7e6c893" /> | <img width="400" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/2a8d4e48-14f6-4092-bb23-cf021e7c6166" /> |
+
+### iOS Live Updates
+
+Podstawowe informacje wyświetlane są w ramach Dynamic Island oraz na ekranie blokady.
+
+<img width="2245" height="1325" alt="obraz" src="https://github.com/user-attachments/assets/2b5784dd-6614-4a8b-86d6-e8c86c06d051" />
+
+### Android Live Updates
+
+Podstawowe informacje wyświetlane są w górnym pasku oraz na ekranie blokady.
+
+<img width="1765" height="1285" alt="obraz" src="https://github.com/user-attachments/assets/da98ddb0-cd65-4501-8495-c38fa5799b04" />
