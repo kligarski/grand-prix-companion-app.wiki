@@ -19,3 +19,15 @@ Widok pokazuje informacje o aktualnym sezonie: harmonogram najbliższych zawodó
 | iOS | iOS (jasny) | Android | Android (jasny) |
 | --- | --- | --- | --- |
 | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/7f7c8099-d25e-44d7-8f36-10c0c371d15a" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/2c60b754-25e9-4047-b1e8-3c24c966c121" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/35556784-8899-421a-9358-3449aee2da55" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/f83c93ab-cb0a-4c44-a156-88423401dca4" /> |
+
+### Widok wyścigu
+
+Widok pokazuje aktualny stan wyścigu. Sekcja pod nagłówkiem składa się z widgetów które wyświetlają najważeniejsze tymczasowe informacje do podglądu: żółte flagi, okrążenie, race control. Akcje w nagłówku pozwalają na sychronizowanie się z transmisją na żywo.
+
+Na środku ekranu wyświetlana jest miniaturka toru. Pokazuje aktualne pozycje kierowców na torze. Klinięcie w nią rozszerza widok i pozwala obrócić, powiększyć za pomocą gestów.
+
+Sekcja na dole jest rozszerzalna. Wyświetla statystyki kierowców, czasy sekcji i odległość od lidera. Kliknięcie na kierowcę wyświetla więcej detali. Sekcję można rozwinąć aby zobaczyć informacje o wszystkich kierowcach (scroll).
+
+| iOS | iOS (jasny) | Android | Android (jasny) |
+| --- | --- | --- | --- |
+| <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/cac53382-3ac4-493b-a60f-3af8cb39cd96" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/dd438613-0000-4db6-abdb-ddb051dd05be" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/b3b03fcb-94f2-4592-9924-08ca399481a7" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/4fcdd2eb-7ebd-4889-b315-3cbc2bacd35e" /> |
