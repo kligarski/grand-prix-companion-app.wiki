@@ -28,6 +28,8 @@ Na środku ekranu wyświetlana jest miniaturka toru. Pokazuje aktualne pozycje k
 
 Sekcja na dole jest rozszerzalna. Wyświetla statystyki kierowców, czasy sekcji i odległość od lidera. Kliknięcie na kierowcę wyświetla więcej detali. Sekcję można rozwinąć aby zobaczyć informacje o wszystkich kierowcach (scroll).
 
+Do stopki przypięty jest widok z wyróżnionym kierowcą, ciągle widoczny.
+
 | iOS | iOS (jasny) | Android | Android (jasny) |
 | --- | --- | --- | --- |
 | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/cac53382-3ac4-493b-a60f-3af8cb39cd96" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/dd438613-0000-4db6-abdb-ddb051dd05be" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/b3b03fcb-94f2-4592-9924-08ca399481a7" /> | <img width="300" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/4fcdd2eb-7ebd-4889-b315-3cbc2bacd35e" /> |
