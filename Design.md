@@ -65,3 +65,11 @@ Panel asystenta, wyświetlany po kliknięciu przycisku w nagłówku. Asystent je
 | iOS | Android |
 | --- | --- |
 | <img width="auto" height="1000" alt="obraz" src="https://github.com/user-attachments/assets/0a5277a0-153a-44d5-ad8c-d6b6b29afd37" /> | <img width="auto" height="1000" alt="obraz" src="https://github.com/user-attachments/assets/d2a85009-2620-426e-9df9-010d46253f4e" /> |
+
+### Ustawienia
+
+Ekran ustawień jest wyświetlany po kliknięciu przycisku z zębatką na Ekranie głównym.
+
+| iOS | Android |
+| --- | --- |
+| <img width="400" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/146153b5-9970-43f8-aa3a-adadf7e6c893" /> | <img width="400" height="auto" alt="obraz" src="https://github.com/user-attachments/assets/2a8d4e48-14f6-4092-bb23-cf021e7c6166" /> |
