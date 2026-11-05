@@ -1,3 +1,4 @@
 - 2026-10-16: Dodanie README.md
 - 2026-10-23: Dodanie wireframeów (https://github.com/kligarski/grand-prix-companion-app/wiki/Design)
 - 2026-10-30: Przygotowanie designów na podstawie wireframe (https://github.com/kligarski/grand-prix-companion-app/wiki/Design)
+- 2026-11-05: Dodanie wspólnych komponentów UI opracowanych na podstawie makiet
