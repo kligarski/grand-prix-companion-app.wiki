@@ -2,3 +2,4 @@
 - 2026-10-23: Dodanie wireframeów (https://github.com/kligarski/grand-prix-companion-app/wiki/Design)
 - 2026-10-30: Przygotowanie designów na podstawie wireframe (https://github.com/kligarski/grand-prix-companion-app/wiki/Design)
 - 2026-11-05: Dodanie wspólnych komponentów UI opracowanych na podstawie makiet
+- 2026-11-12: Utworzenie serwera transmitującego dane do aplikacji, dodanie ekranu testującego połączenie z serwerem (https://github.com/kligarski/grand-prix-companion-app/pull/4)
